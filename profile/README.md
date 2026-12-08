@@ -1,8 +1,26 @@
 # Liatrio Labs
 
-**Innovation Organization** | Open source projects from [Liatrio](https://www.liatrio.com/)
+**Liatrio's public innovation organization.** Frontier and AI-native work we build in the open, from [Liatrio](https://www.liatrio.com/).
 
-Liatrio Labs is Liatrio's open source innovation organization, focused on building tools and workflows that help engineering teams modernize their development practices and improve developer experience.
+## What belongs here
+
+A repo lives in `liatrio-labs` only if it meets **both** of these:
+
+1. **It is frontier or AI-native work**, such as AI-assisted development workflows, prompts, agent tooling, or developer-experience tooling built around AI.
+2. **It is public, or destined to be.** It is something we're willing and ready to share with the world.
+
+**If either is missing, it belongs in the [`liatrio`](https://github.com/liatrio) org.** That includes:
+
+- Internal tools, client-derived work, and anything that exposes how Liatrio operates (for example SOW and pricing tools, internal DNS, internal skill libraries).
+- AI work that will stay internal. AI alone doesn't qualify.
+- Public repos that aren't frontier work.
+
+| | Public / destined to be | Internal-only |
+|---|---|---|
+| **Frontier / AI** | `liatrio-labs` | `liatrio` |
+| **Everything else** | `liatrio` | `liatrio` |
+
+Not sure? Start in `liatrio`. Moving a repo into Labs when it's ready to go public is easy. Pulling something back out after it has been public is not.
 
 ## What We Build
 
