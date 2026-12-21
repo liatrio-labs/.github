@@ -9,11 +9,7 @@ A repo lives in `liatrio-labs` only if it meets **both** of these:
 1. **It is frontier or AI-native work**, such as AI-assisted development workflows, prompts, agent tooling, or developer-experience tooling built around AI.
 2. **It is public, or destined to be.** It is something we're willing and ready to share with the world.
 
-**If either is missing, it belongs in the [`liatrio`](https://github.com/liatrio) org.** That includes:
-
-- Internal tools, client-derived work, and anything that exposes how Liatrio operates (for example SOW and pricing tools, internal DNS, internal skill libraries).
-- AI work that will stay internal. AI alone doesn't qualify.
-- Public repos that aren't frontier work.
+**If either is missing, it belongs in the [`liatrio`](https://github.com/liatrio) org.**
 
 | | Public / destined to be | Internal-only |
 |---|---|---|
